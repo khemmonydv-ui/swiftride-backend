@@ -1,4 +1,4 @@
-package swiftride_backend;
+package com.swiftride;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
