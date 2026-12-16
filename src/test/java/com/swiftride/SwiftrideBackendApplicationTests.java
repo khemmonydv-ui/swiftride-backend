@@ -1,4 +1,4 @@
-package swiftride_backend;
+package com.swiftride;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

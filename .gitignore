@@ -40,3 +40,5 @@ build/
 
 # Maven build
 target/
+# Local application logs
+startup.log
