@@ -1,5 +1,5 @@
 package com.swiftride.entity;
 
-public class user {
+public class User {
         
 }
