@@ -1,5 +1,5 @@
 package com.swiftride.controller;
 
-public class user {
+public class UserController {
         
 }

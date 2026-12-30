@@ -1,5 +1,5 @@
 package com.swiftride.repository;
 
-public class user {
+public class UserRepository {
         
 }
